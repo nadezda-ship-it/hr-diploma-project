@@ -1,0 +1,6 @@
+﻿"Project_ID";"Project_Name";"Client_Company";"City";"Profession";"Work_Type";"Client_Supervisor";"Billing_Rate_EUR";"Status"
+"PRJ001";"BLRT Welding Team";"BLRT Grupp AS";"Tallinn";"Welder";"Metal structure welding and repair support";"Mati Kallas";"21";"Active"
+"PRJ002";"AQ Assembly Line";"AQ Components Kodara OU";"Tartu";"Assembler";"Industrial component assembly";"Priit Tamm";"19";"Active"
+"PRJ003";"Barrus Wood Unit";"Barrus AS";"Voru";"Woodworker";"Wood processing and furniture part preparation";"Aivar Saar";"18";"Active"
+"PRJ004";"Tallink Cleaning Crew";"Tallink Hotels AS";"Tallinn";"Cleaner";"Hotel room and public area cleaning";"Katri Oja";"14";"Active"
+"PRJ005";"Kaubamaja Retail Staff";"Tallinna Kaubamaja AS";"Tallinn";"Salesperson";"Customer service and sales floor support";"Liis Kask";"16";"Active"

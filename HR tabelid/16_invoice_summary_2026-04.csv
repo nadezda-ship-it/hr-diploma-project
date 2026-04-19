@@ -1,0 +1,6 @@
+﻿"Project_ID";"Project_Name";"Client_Company";"Billing_Rate_EUR";"Employees_Count";"Actual_Hours_Total";"Gross_Payroll_Total_EUR";"Employer_Total_Cost_EUR";"Invoice_Revenue_EUR";"Gross_Margin_EUR";"Gross_Margin_Percent"
+"PRJ001";"BLRT Welding Team";"BLRT Grupp AS";"21,00";"10";"1824";"21660,00";"28981,11";"38304,00";"9322,89";"24,34"
+"PRJ002";"AQ Assembly Line";"AQ Components Kodara OU";"19,00";"10";"1832";"19301,20";"25825,00";"34808,00";"8983,00";"25,81"
+"PRJ003";"Barrus Wood Unit";"Barrus AS";"18,00";"10";"1832";"18906,40";"25296,75";"32976,00";"7679,25";"23,29"
+"PRJ004";"Tallink Cleaning Crew";"Tallink Hotels AS";"14,00";"10";"1742";"13116,70";"17550,13";"24388,00";"6837,87";"28,04"
+"PRJ005";"Kaubamaja Retail Staff";"Tallinna Kaubamaja AS";"16,00";"10";"1732";"14635,80";"19582,69";"27712,00";"8129,31";"29,33"

@@ -1,0 +1,4 @@
+HR agent/.env
+HR agent/data/
+HR agent/**/__pycache__/
+HR tabelid/.git_saved_inner_repo/

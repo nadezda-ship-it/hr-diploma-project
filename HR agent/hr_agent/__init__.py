@@ -1,0 +1,1 @@
+"""HR Telegram bot package."""

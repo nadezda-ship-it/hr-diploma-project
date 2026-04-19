@@ -1,0 +1,5 @@
+# PowerShell and Windows
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
